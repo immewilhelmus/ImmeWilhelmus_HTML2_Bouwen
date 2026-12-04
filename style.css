@@ -1,6 +1,7 @@
 body {
   font-family: Arial, sans-serif;
   margin: 2rem;
+  font-size: 30;
 }
 #Mercedes{color:rgb(0, 161, 155);}
 #Ferrari{color:rgb(255, 40, 0);}
@@ -13,4 +14,3 @@ body {
 #Williams{color:rgb(24, 104, 219);}
 #Aston{color:rgb(3, 88, 52);}
 #Cadillac{color:rgb(170, 170, 173);}
-#h1{font-size 30}
