@@ -20,9 +20,9 @@ nav ul li {
          margin-left: 10px;
 }
 nav ul {
-    background-color: rgba(254, 254, 214, 0.746);
+    background-color: rgb(233, 224, 210);
     border-style: solid;
-    border-color: rgb(188, 173, 252);
+    border-color: rgb(199, 252, 173);
     border-width: 2px;
     padding: 10px;
     border-radius: 10px;
