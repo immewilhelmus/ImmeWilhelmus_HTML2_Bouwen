@@ -588,4 +588,22 @@ KLEUR
 Nu wel oprecht kleur
 
 </details>
+
+<details>
+<summary>04-12-2026 11:25:29 (UTC+01:00) | Run | immewilhelmus | 1 gewijzigde bestanden (+2/−1)</summary>
+
+- **Uitgevoerd door:** immewilhelmus
+- **Branch:** main
+- **Websitebestanden na deze actie:** 3
+- **Vorige opgeslagen versie:** [4a07f3a68debfc2749131be66a71a0563f33bd21](https://github.com/immewilhelmus/ImmeWilhelmus_HTML2_Bouwen/commit/4a07f3a68debfc2749131be66a71a0563f33bd21)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 2 | 1 |
+
+**Verwachting voor Run**
+
+Grotere (of kleinere) letters. ALS hij niet crashed
+
+</details>
 <!-- arhc-weblab:log:end -->
