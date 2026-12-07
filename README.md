@@ -1021,4 +1021,22 @@ Kijken of die header klopt - testen en fixen
 Kijken of die header klopt - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:45:54 (UTC+01:00) | Run | immewilhelmus | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** immewilhelmus
+- **Branch:** main
+- **Websitebestanden na deze actie:** 3
+- **Vorige opgeslagen versie:** [473fcbaa63745eab19f1fb6deac7c10ac97f5349](https://github.com/immewilhelmus/ImmeWilhelmus_HTML2_Bouwen/commit/473fcbaa63745eab19f1fb6deac7c10ac97f5349)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+Lettertype veranderen
+
+</details>
 <!-- arhc-weblab:log:end -->
